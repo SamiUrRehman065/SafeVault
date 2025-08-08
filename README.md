@@ -158,6 +158,41 @@ Open-source for learning, portfolio enhancement, and architecture inspiration.
 
 ---
 
+## 🔐 Security Architecture & Evaluation
+
+SafeVault was designed with security-first principles from the ground up. All major security concerns — including input validation, authentication, authorization, and vulnerability mitigation — have been addressed using best practices and modern frameworks.
+
+### ✅ GitHub & Copilot Integration
+
+- The project is version-controlled and documented on GitHub, with a clear folder structure, setup guide, and reflection.
+- Copilot was used throughout development to assist in writing secure, maintainable code — especially for validation, Identity configuration, and role-based access control.
+
+### 🧠 Secure Development Highlights
+
+| Concern               | Implementation                                                                 |
+|-----------------------|----------------------------------------------------------------------------------|
+| **Input Validation**  | All forms use `[Required]`, `[Phone]`, and context-aware model validation.      |
+| **SQL Injection**     | EF Core ORM eliminates raw SQL risks; no direct query manipulation is used.     |
+| **XSS Prevention**    | Razor views auto-encode output; no untrusted HTML is rendered.                  |
+| **Authentication**    | ASP.NET Core Identity with secure password hashing and session cookies.         |
+| **Authorization**     | Role-based access enforced in controllers and views (`Admin`, `Manager`, `User`).|
+| **Session Security**  | Cookies expire on browser close; persistent login is disabled.                  |
+| **Testing & Debugging**| Manual testing confirmed secure login, role isolation, and form validation.     |
+
+### 💬 Copilot’s Role
+
+Copilot acted as a development companion — not just generating code, but guiding architectural decisions. It helped:
+
+- Design secure user models and Identity flows
+- Implement RBAC with clarity and modularity
+- Review controller logic for role enforcement
+- Suggest validation strategies and session handling
+- Reflect on vulnerabilities and document fixes
+
+> _“Security isn’t a checklist — it’s a mindset. Every line of code in SafeVault was written with clarity, accountability, and trust.”_
+
+---
+
 ## 🧑‍💻 Author
 
 **Sami Ur Rehman**  
